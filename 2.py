@@ -1,0 +1,6 @@
+Dictionary = {"India": "Hindi","United States": "English","United Kingdom": "English","France": "French","Germany": "German","Spain": "Spanish","Italy": "Italian","Portugal": "Portuguese","Russia": "Russian","China": "Chinese","Japan": "Japanese","South Korea": "Korean","Brazil": "Portuguese","Argentina": "Spanish","Mexico": "Spanish","Canada": "English/French","Australia": "English","New Zealand": "English","South Africa": "English","Egypt": "Arabic","Saudi Arabia": "Arabic","United Arab Emirates": "Arabic","Iran": "Persian","Iraq": "Arabic","Turkey": "Turkish","Pakistan": "Urdu","Bangladesh": "Bengali","Sri Lanka": "Sinhala","Nepal": "Nepali","Bhutan": "Dzongkha","Thailand": "Thai","Malaysia": "Malay","Indonesia": "Indonesian","Philippines": "Filipino","Vietnam": "Vietnamese","Myanmar": "Burmese","Afghanistan": "Pashto", "Greece": "Greek","Netherlands": "Dutch","Belgium": "Dutch/French","Sweden": "Swedish","Norway": "Norwegian","Denmark": "Danish","Finland": "Finnish","Poland": "Polish","Czech Republic": "Czech","Hungary": "Hungarian","Romania": "Romanian"}
+country = input("Enter the name of the country: ")
+if country in Dictionary:
+    print("The language of", country, "is", Dictionary[country])
+else:
+    print("Sorry, the country is not in the dictionary.")
